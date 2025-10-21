@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love — Zipper Reveal</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <div class="paper-container"> 
+      <h1 class="intro">Hey, you with the beautiful eyes.. —♡— mind if I steal a second of your time? </h1>
+      
+      <button class="yes">😑👉 Yes</button>
+      <button class="no">No</button>
+  </div> 
+
+<script>
+  const yesBtn = document.querySelector('.yes');
+  const noBtn = document.querySelector('.no');
+  const paperContainer = document.querySelector('.paper-container');
+
+  noBtn.addEventListener('click', () => {
+    paperContainer.innerHTML = `
+      <div class="new-content">
+        Oh !... If you ever feel lost or hurt, just remember — I’m here for you, always  🥺🫶
+        <br><br>
+        <a href="https://instagram.com/riyad._.abdou" target="_blank" class="icon instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    `;
+  });
+
+  yesBtn.addEventListener('click', () => {
+    paperContainer.innerHTML = `
+ <div class="new-content">
+
+  <div class="row">
+      <div class="snippet snippet-long">
+          You know… sometimes words simply fall short when it comes to a wonderful girl like you. ✨💖 
+      </div>
+  </div>
+  
+  <div class="row">
+      <div class="snippet snippet-square" style="transform: rotate(2.5deg);">
+          The way you shine, the way you speak, even your quiet moments — they all bring a kind of calm and joy that makes everything feel lighter. 🌿🌟 
+      </div>
+      <div class="snippet snippet-square" style="background-color: #f1ffe6; transform: rotate(-1.5deg);">
+          You don’t need to change a thing; the world feels softer, kinder, just because you exist. 🌸😌 
+      </div>
+  </div>
+  
+  <div class="row">
+      <div class="snippet snippet-round">
+          And if life ever feels heavy, remember — someone out here admires you and believes in you more deeply than you could ever imagine. 🗝️💕
+      </div>
+  </div>
+  
+  <span class="love">I love You <br> ♡2025/10/21</span>
+</div>
+
+
+    `;
+  });
+</script>
+ 
+</body>
+</html>
+
+ 
